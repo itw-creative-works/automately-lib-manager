@@ -5,10 +5,10 @@
   "main": "index.js",
   "typings": "index.d.ts",
   "scripts": {
-    "test": "jest",
+    "test": "workkit test",
     "publish:next": "npm publish --tag next",
     "prepare": "node -e \"require('prepare-package')()\"",
-    "prepare:watch": "nodemon -w ./src -e '*' --exec 'npm run prepare'"
+    "prepare:watch": "node -e \"require('prepare-package/watch')()\""
   },
   "repository": {
     "type": "git",
@@ -28,6 +28,10 @@
   ],
   "author": "ITW Creative Works",
   "license": "Apache-2.0",
+  "private": false,
+  "publishConfig": {
+    "access": "public"
+  },
   "bugs": {
     "url": "https://github.com/itw-creative-works/automately-lib-manager/issues"
   },
@@ -41,13 +45,13 @@
     "replace": {}
   },
   "dependencies": {
-    "automately-lib-darwin": "^1.0.1",
-    "automately-lib-linux": "^1.0.1",
-    "automately-lib-win32": "^1.0.1",
+    "automately-lib-darwin": "^1.0.2",
+    "automately-lib-linux": "^1.0.2",
+    "automately-lib-win32": "^1.0.2",
     "itwcw-package-analytics": "^1.0.4"
   },
   "devDependencies": {
-    "jest": "27.4.5",
-    "prepare-package": "^1.1.12"
+    "prepare-package": "^1.2.5",
+    "workkit-core": "^0.128.0"
   }
 }

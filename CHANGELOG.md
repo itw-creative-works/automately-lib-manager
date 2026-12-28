@@ -15,6 +15,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - `Security` in case of vulnerabilities.
 
 ---
+## [Unreleased]
+### Security
+- (no issue) - Asks for the native parts that no longer bring `cmake-js`, so an install is free of `request`, `form-data` and the old `tar`, the packages with the critical security warnings.
+
+---
 ## [1.0.0] - 2024-06-19
 ### Added
 - Initial release of the project 🚀
