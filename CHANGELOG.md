@@ -17,6 +17,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 ---
 ## [Unreleased]
 
+## [1.0.3] - 2026-12-28
+
 ### Changed
 - (no issue) - The README says what the package is and how to install, use and test it.
 - (no issue) - Built with `prepare-package` 2. What the package does is unchanged.
