@@ -42,16 +42,17 @@
   "preparePackage": {
     "input": "./src",
     "output": "./dist",
-    "replace": {}
+    "replace": {},
+    "type": "copy",
+    "hooks": {}
   },
   "dependencies": {
-    "automately-lib-darwin": "^1.0.2",
-    "automately-lib-linux": "^1.0.2",
-    "automately-lib-win32": "^1.0.2",
-    "itwcw-package-analytics": "^1.0.4"
+    "automately-lib-darwin": "^1.0.3",
+    "automately-lib-linux": "^1.0.3",
+    "automately-lib-win32": "^1.0.3"
   },
   "devDependencies": {
-    "prepare-package": "^1.2.5",
+    "prepare-package": "^2.3.0",
     "workkit-core": "^0.128.0"
   }
 }
